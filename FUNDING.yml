@@ -1,0 +1,7 @@
+# Organization-wide funding config: applies to every Norconex repository
+# that does not define its own .github/FUNDING.yml.
+#
+# Note the location -- FUNDING.yml at the ROOT of this .github repository,
+# not nested inside another .github/ folder.
+
+github: Norconex
